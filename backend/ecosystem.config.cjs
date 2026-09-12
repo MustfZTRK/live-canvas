@@ -3,7 +3,7 @@ module.exports = {
     {
       name: 'live-canvas-backend',
       script: 'dist/index.js',
-      cwd: 'C:/Users/musta/Masaüstü/Docker/Live-Canvas/backend',
+      cwd: './',
       instances: 1,
       autorestart: true,
       watch: false,
