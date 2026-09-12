@@ -1,0 +1,26 @@
+{
+  "name": "live-canvas-frontend",
+  "version": "3.0.0",
+  "description": "Live-Canvas Frontend - Real-time collaborative canvas platform",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "clean": "if exist dist rmdir /s /q dist"
+  },
+  "keywords": [
+    "canvas",
+    "collaboration",
+    "real-time",
+    "drawing",
+    "whiteboard"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vite": "^7.3.5"
+  }
+}

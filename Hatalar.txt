@@ -1,0 +1,19 @@
+-Youtube nesnesi canvasa eklendikten sonra taşınırken bırakma takılı kalıyor, bırakmama rağmen nesne mouse ile hareket ediyor.(diğer nesnelerde de aynı sorun olmamasını sağla.)
+-Renkli çizimler live-stream ile paylaşılmıyor.
+-Mouse scroll-button ile canvas içerisinde web sayfası yakınlaştırma aktif oluyor.
+-Stickerslar sabit yere ekleniyor, taşınamıyor.
+-Karanlık-aydıklık-auto site renklendirmeleri için eklenmiş butonları ben kaldırdım, sen header'a sabit olarak ekle. varsa aynı işlevi yapan butonlar onları kaldır.
+-Canvas Panoları ve Ekip Üyeleri butonlarını header'da yanyana olacak şekilde hizala.
+-Canvas Panoları iframe i seçim sonrası kapansın ve seçim yapılacak pano butonlarının boyutları küçült.
+-ileri al- geri al - arkaya gönder - öne gönder butonları çalışmıyor.
+-Sil butonu aktif select moduna geçsin. Sil aktif olduğunda seçilen nesneleri canvasdan kaldırsın.
+-Çoklu seçim alanı mouse hizasından farklı bir yerden seçmeye başlıyor.
+-Yeni Proje Başlat sayfasını daha moduler bir yapıya dönüştür. Daha minimalist bir görünüm olsun.
+-Anasayfa scroll aktif olmuyor. Giriş yapılmamış hali ile sayfa aşşağı kaymıyor.
+-%100 de iken giriş yap ve kayıt ol cardları sayfada çok büyük duruyor, biraz küçült ve daha uygun bir görünüme getir.
+-Anasayfada yerleşim kenarlara çok yakın, biraz içeri girintili yerleştirilmeli.
+
+
+Bu hataları tek tek analiz et. Hataları tespit et, hataların giderilmesinin önünde engeller varsa düzeltilmesi gereken yerleride tespit et, işlem adımlarına böl ve hata-çözümler.md ye kaydet daha sonra .md üzerinden sırasıyla ilerleyelim.
+
+

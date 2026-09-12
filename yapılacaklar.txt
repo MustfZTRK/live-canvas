@@ -1,0 +1,12 @@
+Live-Canvas projesi oluşturmanı istiyorum, işte özellikleri:
+    kullanıcı giriş sistemi olmalı.
+    kullanıcı hazırlayacağı içeriği live-stream ile bağlantı yoluyla diğer kullanıcıların hazırlanan içeriği canlı takip edebilmesini sağla.
+    kullanıcı veya ekip olarak bir proje-canvas-pano üzerinde çalışabilmeli.
+    projede oluşturulan canvas'a çizimler tablolar semboller dış kaynaklardan veriler ekleyebilmeli.
+    Dış kaynaklar: youtube,X,instagram,github,reddit,image url, website url, web site urlsindeki sayfa resmi gibi eklemeler yapabilmeli.
+    Araştırma yapanlar, proje geliştirenler, dedektifler, hukuk asistanları,içerik üreticileri gibi kullanım amaçlarına yönelik projelerin yapım aşamasındaki planlamalar veriler kayıtlar içeriklerin görüntülemesi ve derlenmesi için kullanılmalı.
+    Kullanıcı projede çalışacak ekip üyelerine yetkilendirme verebilmeli.
+    Kullanıcı birden fazla pano üzerinde çalışabilmeli ve her birini kendi veya ekip için çeşitli izinlerle yönetebilmeli.
+    Dışarıdan çalışmayı takip edecekler için paylaşılan bağlantı giriş yapmayan kullanıcılar için bile erişilebilir olmalı ve pano üzerindeki değişikliği anlık takip edebilmeli.
+    Giriş, kayıt, yeni proje oluştur, daha önceki projeleri düzenle, oluşturulmuş projeler üzerinde yetkilendirme izinlerini kontrol et, dış bağlantı izinleri, live-stream izinleri gibi yetkileri kontrol mekanizmaları ekle.
+    
